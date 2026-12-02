@@ -1,0 +1,15 @@
+[project]
+name = "lab4"
+version = "0.1.0"
+description = "ЛР4. FP32 проти INT8"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "numpy==2.5.3",
+    "onnx==1.23.2",
+    "onnxruntime==1.29.0",
+    "pandas==3.0.6",
+    "pillow==13.0.0",
+    "scikit-learn==1.9.1",
+    "torch==2.14.1",
+    "torchvision==0.29.2",
+]

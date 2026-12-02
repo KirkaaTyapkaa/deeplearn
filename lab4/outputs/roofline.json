@@ -1,0 +1,210 @@
+{
+  "summary": {
+    "layers": 21,
+    "macs": 925289472,
+    "ops": 1850578944,
+    "FP32": {
+      "bytes": 54205208,
+      "intensity_total": 34.140242465262745,
+      "conv_intensity_min": 9.667673716012084,
+      "conv_intensity_max": 122.03389830508475
+    },
+    "INT8": {
+      "bytes": 13551302,
+      "intensity_total": 136.56096986105098,
+      "conv_intensity_min": 38.670694864048336,
+      "conv_intensity_max": 488.135593220339
+    }
+  },
+  "layers": [
+    {
+      "name": "conv1",
+      "macs": 60211200,
+      "weights": 9408,
+      "input": 76800,
+      "output": 409600,
+      "intensity_FP32": 60.72027881760682,
+      "intensity_INT8": 242.88111527042727
+    },
+    {
+      "name": "layer1.0.conv1",
+      "macs": 58982400,
+      "weights": 36864,
+      "input": 102400,
+      "output": 102400,
+      "intensity_FP32": 122.03389830508475,
+      "intensity_INT8": 488.135593220339
+    },
+    {
+      "name": "layer1.0.conv2",
+      "macs": 58982400,
+      "weights": 36864,
+      "input": 102400,
+      "output": 102400,
+      "intensity_FP32": 122.03389830508475,
+      "intensity_INT8": 488.135593220339
+    },
+    {
+      "name": "layer1.1.conv1",
+      "macs": 58982400,
+      "weights": 36864,
+      "input": 102400,
+      "output": 102400,
+      "intensity_FP32": 122.03389830508475,
+      "intensity_INT8": 488.135593220339
+    },
+    {
+      "name": "layer1.1.conv2",
+      "macs": 58982400,
+      "weights": 36864,
+      "input": 102400,
+      "output": 102400,
+      "intensity_FP32": 122.03389830508475,
+      "intensity_INT8": 488.135593220339
+    },
+    {
+      "name": "layer2.0.conv1",
+      "macs": 29491200,
+      "weights": 73728,
+      "input": 102400,
+      "output": 51200,
+      "intensity_FP32": 64.86486486486487,
+      "intensity_INT8": 259.4594594594595
+    },
+    {
+      "name": "layer2.0.conv2",
+      "macs": 58982400,
+      "weights": 147456,
+      "input": 51200,
+      "output": 51200,
+      "intensity_FP32": 118.0327868852459,
+      "intensity_INT8": 472.1311475409836
+    },
+    {
+      "name": "layer2.0.downsample.0",
+      "macs": 3276800,
+      "weights": 8192,
+      "input": 102400,
+      "output": 51200,
+      "intensity_FP32": 10.126582278481013,
+      "intensity_INT8": 40.50632911392405
+    },
+    {
+      "name": "layer2.1.conv1",
+      "macs": 58982400,
+      "weights": 147456,
+      "input": 51200,
+      "output": 51200,
+      "intensity_FP32": 118.0327868852459,
+      "intensity_INT8": 472.1311475409836
+    },
+    {
+      "name": "layer2.1.conv2",
+      "macs": 58982400,
+      "weights": 147456,
+      "input": 51200,
+      "output": 51200,
+      "intensity_FP32": 118.0327868852459,
+      "intensity_INT8": 472.1311475409836
+    },
+    {
+      "name": "layer3.0.conv1",
+      "macs": 29491200,
+      "weights": 294912,
+      "input": 51200,
+      "output": 25600,
+      "intensity_FP32": 39.66942148760331,
+      "intensity_INT8": 158.67768595041323
+    },
+    {
+      "name": "layer3.0.conv2",
+      "macs": 58982400,
+      "weights": 589824,
+      "input": 25600,
+      "output": 25600,
+      "intensity_FP32": 46.00638977635783,
+      "intensity_INT8": 184.0255591054313
+    },
+    {
+      "name": "layer3.0.downsample.0",
+      "macs": 3276800,
+      "weights": 32768,
+      "input": 51200,
+      "output": 25600,
+      "intensity_FP32": 14.953271028037383,
+      "intensity_INT8": 59.81308411214953
+    },
+    {
+      "name": "layer3.1.conv1",
+      "macs": 58982400,
+      "weights": 589824,
+      "input": 25600,
+      "output": 25600,
+      "intensity_FP32": 46.00638977635783,
+      "intensity_INT8": 184.0255591054313
+    },
+    {
+      "name": "layer3.1.conv2",
+      "macs": 58982400,
+      "weights": 589824,
+      "input": 25600,
+      "output": 25600,
+      "intensity_FP32": 46.00638977635783,
+      "intensity_INT8": 184.0255591054313
+    },
+    {
+      "name": "layer4.0.conv1",
+      "macs": 29491200,
+      "weights": 1179648,
+      "input": 25600,
+      "output": 12800,
+      "intensity_FP32": 12.105926860025221,
+      "intensity_INT8": 48.423707440100884
+    },
+    {
+      "name": "layer4.0.conv2",
+      "macs": 58982400,
+      "weights": 2359296,
+      "input": 12800,
+      "output": 12800,
+      "intensity_FP32": 12.365822241305281,
+      "intensity_INT8": 49.463288965221125
+    },
+    {
+      "name": "layer4.0.downsample.0",
+      "macs": 3276800,
+      "weights": 131072,
+      "input": 25600,
+      "output": 12800,
+      "intensity_FP32": 9.667673716012084,
+      "intensity_INT8": 38.670694864048336
+    },
+    {
+      "name": "layer4.1.conv1",
+      "macs": 58982400,
+      "weights": 2359296,
+      "input": 12800,
+      "output": 12800,
+      "intensity_FP32": 12.365822241305281,
+      "intensity_INT8": 49.463288965221125
+    },
+    {
+      "name": "layer4.1.conv2",
+      "macs": 58982400,
+      "weights": 2359296,
+      "input": 12800,
+      "output": 12800,
+      "intensity_FP32": 12.365822241305281,
+      "intensity_INT8": 49.463288965221125
+    },
+    {
+      "name": "fc",
+      "macs": 3072,
+      "weights": 3072,
+      "input": 512,
+      "output": 6,
+      "intensity_FP32": 0.4278551532033426,
+      "intensity_INT8": 1.7114206128133704
+    }
+  ]
+}
